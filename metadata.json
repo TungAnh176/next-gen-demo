@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Smart Meeting Manager",
+  "description": "A React SPA demonstrating AI-driven UI control using Gemini. Features context-aware chat, smart form filling, and automated tutorials.",
+  "requestFramePermissions": []
+}
